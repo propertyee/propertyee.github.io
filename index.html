@@ -17,14 +17,15 @@
   <meta name="twitter:card" content="summary_large_image">
   <!--
     One file to send as it is, for example in WhatsApp. It needs no internet and no scripts.
-    It is also online at https://propertyee.github.io: copy it over index.html in the repository of that name.
+    /git-commit keeps its text true, and /git-push puts it online at https://propertyee.github.io.
 
-    To bring it up to date, every sentence in English and in Thai:
-    1. A step: change its class (done, now, next, todo, later). The label and the dot follow. Move its lines from
-       "Still to build" (class to) to "Already works" (class ok).
-    2. A whole stop: change the class of its section and of its entry in "stops", the label on its sign, and `left` of
-       .train (20% is between the first and the second stop, 40% between the second and the third).
+    To change it, every sentence in English and in Thai:
+    1. A step: its class (done, now, next, todo, later). The label and the dot follow. Its lines move from
+       "Still to build" (the list with class to) to "Already works" (class ok). A step that is done has only the list ok.
+    2. A whole stop: the class of its section and of its entry in "stops", the label on its sign, and `left` of .train
+       (20% is between the first and the second stop, 40% between the second and the third).
     3. The board "Right now", the diary, the headline and the date at the end.
+    Then: node frontend/tools/roadmap.mjs check
   -->
   <style>
     /* Text is ink or grey on white, or white on brick and earth: 7 to 1 or better, and 6 to 1 on coral. Signal red carries no text. */
